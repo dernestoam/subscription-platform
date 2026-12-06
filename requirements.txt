@@ -1,4 +1,4 @@
-pandas
-numpy
-faker
-pyarrow
+pandas == 3.1.1
+numpy == 2.5.5
+faker == 40.63.0
+pyarrow == 26.0.1
